@@ -1,4 +1,4 @@
-==Introduction==
+#Introduction#
 [https://play.google.com/store/apps/details?id=com.imperihome.lite Imperihome] is a smart phone application that integrates natively with several domoticz systems. A Generic REST API has been made available for other systems to integrate themselves with it.
 
 The below procedures are made to provide a gateway that will permit a user to use the smartphone app with Domoticz.
@@ -12,7 +12,7 @@ There will be a Client (ImperiHome), a protocolar gateway (The gateway below) an
 | [[File:Screenshot_2014-06-20-19-47-53-200px.jpg|none|link=|center|frame|Imperihome screen 2]]
 |}
 
-=== Features ===
+# Features #
 * all switches (but no arm, no ack as not available in DZ)
 * all temp/humidity/weather/uv/pressure sensors
 * all utilities
@@ -20,12 +20,7 @@ There will be a Client (ImperiHome), a protocolar gateway (The gateway below) an
 * rooms have been mapped upon DZ tabs for more clarity
 * basic thermostat setpoint as in DZ
 
-=== TODO ===
-* Full usage curves from Imperihome
-* Managing several Cameras
-* RGB
-
-=== General troubleshooting ===
+# General troubleshooting #
 
 Please remember that unix scripts need the execution right and read right. 
 
@@ -36,10 +31,10 @@ If you run the gateway on a different server than domoticz, add it in the setup 
 Support in English: [http://domoticz.com/forum/viewtopic.php?f=31&t=6619&p=43787#p43787]
 Support in French: [http://easydomoticz.com/forum/viewtopic.php?f=12&t=573]
 
-=== Architecture ===
+# Architecture #
 [[File:imperihome.png]]
 
-=== Getting the code ===
+# Getting the code #
 
  cd ~/domoticz/
  git clone https://github.com/empierre/MyDomoAtHome MyDomoAtHome
@@ -48,7 +43,7 @@ Support in French: [http://easydomoticz.com/forum/viewtopic.php?f=12&t=573]
  cp production.yml.def production.yml
  cp development.yml.def development.yml
 
-=== Configuring the app ===
+# Configuring the app #
 
 The url has to be changed by your domoticz system address/port (replace 192.168.0.24 by your IP and 8080 by your port):
 *development.yml
@@ -62,7 +57,7 @@ Also edit MyDomoAtHome.sh and change the path line 20 to your home installation,
 
 If you want to change the default port (5001) please do so in the MyDomoAtHome.sh .
 
-=== Starting the service ===
+# Starting the service #
 
 To start the service:
 
@@ -77,7 +72,7 @@ To restart the service :
     sudo service MyDomoAtHome.sh reload
 
 
-==== How to check installation is correct ====
+# How to check installation is correct #
 
 In a web browser call the url:
 
@@ -93,7 +88,7 @@ In another tab call those url:
 
 In the first you'll get what Imperihome will see, in the second what Domoticz provide. In case you need support in the [http://www.domoticz.com/forum/viewtopic.php?f=5&t=2713 Forum], please include both and send the domoticz.db to domoticz AT e-nef.com.
 
-==== Now you can configure ImperiHome App ====
+# Now you can configure ImperiHome App #
 
 You can now add a device within the Imperihome app:
 *go to parameters / My Systems / Add a system
@@ -101,13 +96,13 @@ You can now add a device within the Imperihome app:
 *type in your gateway base url your_ip:port then next and finished !
 
 
-=== Upgrading your version ===
+# Upgrading your version #
 
 Simply run the following command in the MyDomoAtHome directory:
 
   sh ./update-mdah.sh  
 
-=== Accessing the Gateway from the outide of your network ===
+# Accessing the Gateway from the outide of your network #
 
 The best way is to setup the nginx for both domoticz and the gateway: http://www.domoticz.com/wiki/Secure_Remote_Access
 
